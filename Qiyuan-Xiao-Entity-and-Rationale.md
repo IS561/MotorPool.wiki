@@ -11,12 +11,16 @@ this entity class contains all vehicle that operated or owned by employees or th
 4. UK Risk Management
 UK Risk Management is the company that has the car insurance contract with the university. Thus, the UK Risk Management represent as a whole to be the individual in this entity class. It has properties like: Address: 1 TEXT, PhoneNumber: 1 TEXT
 
-# Relationship
+# Relationship(????not really understand what the professor asks us to write)
 1. employees drivers drives cars. 
 2. employee drivers work for the university
 3. the university signs the car insurance contract with UK Risk Management
 4. employee drivers work for certain department in the University of Kentucky
 
-
+# Rationale
+1. As for the drivers, we are in the scenario that is about university motor pool therefore university employee drivers are the subject of the driving motion itself which makes them one of the subject in this scenario.
+2. As for departments, the employees work at certain departments and specific departments like business departments might have specific instructions on motor vehicle. Also, in document D-1-1.PDF and mvrrelease.doc it mentioned specifically about cars department and the departments that signs the MVR information and release form with UK Risk Management.
+3. As for motor vehicle, it is definitely very important in this scenario because this scenario is about entities and relationship around different especially bad motor vehicle situation.
+4. As for UK Risk Management, this is the entity that signs the contract with the university and different departments. And it also provide cars for employees at the university. It plays a very important part in this relationship because without it, this scenario won't exit and major party involved in this scenario will change.
 
  
