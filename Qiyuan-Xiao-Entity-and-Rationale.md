@@ -12,6 +12,11 @@ this entity class contains all vehicle that operated or owned by employees or th
 UK Risk Management is the company that has the car insurance contract with the university. Thus, the UK Risk Management represent as a whole to be the individual in this entity class. It has properties like: Address: 1 TEXT, PhoneNumber: 1 TEXT
 
 # Relationship
+1. employees drivers drives cars. 
+2. employee drivers work for the university
+3. the university signs the car insurance contract with UK Risk Management
+4. employee drivers work for certain department in the University of Kentucky
+
 
 
  
