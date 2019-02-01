@@ -1,10 +1,9 @@
 # Entities
-- Motor Vehicle Record (MVR) Release and Information Form
-  - Description: It is a form filed by an employee who wants to borrow UK vehicles and to be used by the University's Risk Management department.
-  -
+- **Motor Vehicle Record (MVR) Release and Information Form**
+  - **Description**: It is a form submitted by an employee who wants to borrow a UK vehicle and to be used by the University's Risk Management department to get information of the applicant's drving record.
+  - **Attributes**: DriverInformation: 1 TEXT   DepartmentInformation: 1 TEXT   Date: 1 DATE
 - 
   - 
-2. 
 # Relationships
 # Rationales
 
