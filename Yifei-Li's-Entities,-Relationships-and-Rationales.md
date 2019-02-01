@@ -8,12 +8,18 @@
  
 # Relationships
 - **Fills in a form**
-  - Scope note:
   - Domain: Driver
   - Codomain: Motor Vehicle Record (MVR) Release and Information Form
   - Arity: 2
   - Cardinality: 1-many
 
+- **Receives a form from**
+  - Domain: Risk Management
+  - Codomain: Driver
+  - Arity: 2
+  - Cardinality: 1-many
+
 # Rationales
+I choose the MVR form is because it is one of the most important documents that need to be filled in for a driver to borrow a UK vehicle from the university. Moreover, I think it should be carefully archived and made easily accessible for further reference.
 
 
