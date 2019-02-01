@@ -2,10 +2,10 @@
 
 ## Entity Class
 
-Here are the entity classes I've found:
-
 - Accident
-- Insurance
+- Vehicle Accident Report
+- Insurance Claim
+- Procedure for Vehicle Accident Report and Liability Claims
 
 ## Relationships
 
