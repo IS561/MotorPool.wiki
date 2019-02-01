@@ -1,5 +1,8 @@
 Welcome to the MotorPool wiki!
 
+# Pages Link
+- [Qiyuan Xiao](https://github.com/IS561/MotorPool/wiki/Qiyuan-Xiao-Entity-and-Rationale)
+- [Yifei Li](https://github.com/IS561/MotorPool/wiki/Yifei-Li's-Entities,-Relationships-and-Rationales)
 
 Just testing. Others edit
 
