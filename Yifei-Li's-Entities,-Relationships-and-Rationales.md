@@ -1,3 +1,3 @@
-#Entities
-#Relationships
-#Rationales
+# Entities
+# Relationships
+# Rationales
