@@ -1,7 +1,7 @@
 # Entity Class:
-# 1. University of Kentucky employee driver: 
+##  1. University of Kentucky employee driver: 
 this entity class contain all employees who works and drives at University of Kentucky. Every individual who works at the university is an individual belong to this class. 
-## Properties 
+###  Properties 
 * Name:1 Text
 * Work phone:1..2 Text
 * Address:1 Text
@@ -15,43 +15,43 @@ this entity class contain all employees who works and drives at University of Ke
 * DateOfHire: 1 Time
 * DriverLisence: 1 Text
 
-# 2. University of Kentucky departments:
+## 2. University of Kentucky departments:
 this entity class contains all administration departments in the university of Kentucky. Each individual is one department. 
-## Properties 
+### Properties 
 UKDepartment:0..1 Text
 DepartmentNumber:1 Text
 Supervisor/Contact:1 Text
 Supervisor/ContactPhone: 1 Text
 
-# 3. Motor Vehicle
+## 3. Motor Vehicle
 this entity class contains all vehicle that operated or owned by employees or the university. Each individual in this entity class is one motor vehicle. 
 
-## Properties 
+### Properties 
 * Driver:1 Text
 * IsUKVehicle: 1 Text
 * Department: 1 Text
 * LicensePlate: 1 Text
 
-# 4. UK Risk Management
+## 4. UK Risk Management
 UK Risk Management is the company that has the car insurance contract with the university. Thus, the UK Risk Management represent as a whole to be the individual in this entity class. 
-## Properties 
+### Properties 
 * Address: 1 Text
 * PhoneNumber: 1 Text
 
 # Relationship
-# 1. Drive  
+## 1. Drive  
 Domain: employee driver
 Codomain: car
 Arity: 2 (binary relationship)
 Cardinality: 1-to-1
 
-# 2. work for
+## 2. work for
 Domain: university
 Codomain: employee driver
 Arity: 2 (binary relationship)
 Cardinality: 1-to-many
 
-# 3.  signs the car insurance contract 
+## 3.  signs the car insurance contract 
 Domain: the university
 Codomain: UK Risk Management
 Arity: 2 (binary relationship)
