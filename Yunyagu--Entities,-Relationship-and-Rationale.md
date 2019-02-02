@@ -38,7 +38,9 @@ An example of this: Dealing with aggressive drivers: avoid eye contact, allow fe
 * PassOrNot (Type: yes vs. no)
 
 # Relationships
+
 * Learns 
+
 Scope note: participation of a passenger van driver in a Driver safety awareness training course.
 Domain: Passenger van drivers 
 Codomain: Driver safety awareness training course
@@ -46,6 +48,7 @@ Arity: 2 (binary relationship)
 Cardinality: many-to-1
 
 * Has content 
+
 Scope note: The content of learning objects in the training course
 Domain: Driver safety awareness training course
 Codomain: Driver safety awareness training course content
@@ -54,6 +57,7 @@ Cardinality: 1-to-many
 Remarks: There are many topics involves in the whole course, and for each scenario under these topics there are many contents in them.
 
 * Takes
+
 Scope note: participation of a passenger van driver in a Driver safety awareness training course test
 Domain: Passenger van drivers 
 Codomain: Test 
@@ -62,6 +66,7 @@ Cardinality: many-to-1
 Remarks: After completing the learning materials, the driver takes the course test to receive the license.
 
 * Leads to 
+
 Scope note: After the test is over, there will be a result for the driver
 Domain: Test
 Codomain: Training result 
