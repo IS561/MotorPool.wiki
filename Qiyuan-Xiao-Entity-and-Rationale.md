@@ -1,15 +1,42 @@
 # Entity Class:
 1. University of Kentucky employee driver: 
-this entity class contain all employees who works and drives at University of Kentucky. Every individual who works at the university is an individual belong to this class. It has properties like: Name:1 TEXT,Work phone:1..2 TEXT, Address:1 TEXT, City:1 TEXT, ST:1 TEXT, Zip:1 TEXT, Sex:1 TEXT, DateOfBirth: 1 TIME, LisenceIssueState:1 TEXT, YearsDrivingExperience: 1 TEXT, DateOfHire: 1 TIME, DriverLisence: 1 TEXT
+this entity class contain all employees who works and drives at University of Kentucky. Every individual who works at the university is an individual belong to this class. 
+## Properties 
+* Name:1 Text
+* Work phone:1..2 Text
+* Address:1 Text
+* City:1 Text
+* ST:1 Text
+* Zip:1 Text
+* Sex:1 Text
+* DateOfBirth: 1 Time
+* LisenceIssueState:1 Text
+* YearsDrivingExperience: 1 Text
+* DateOfHire: 1 Time
+* DriverLisence: 1 Text
 
 2. University of Kentucky departments:
-this entity class contains all administration departments in the university of Kentucky. Each individual is one department. It has properties like: UKDepartment:0..1 TEXT, DepartmentNumber:1 TEXT, Supervisor/Contact:1 TEXT, Supervisor/ContactPhone: 1 TEXT
+this entity class contains all administration departments in the university of Kentucky. Each individual is one department. 
+## Properties 
+UKDepartment:0..1 Text
+DepartmentNumber:1 Text
+Supervisor/Contact:1 Text
+Supervisor/ContactPhone: 1 Text
 
 3. Motor Vehicle
-this entity class contains all vehicle that operated or owned by employees or the university. Each individual in this entity class is one motor vehicle. It has properties like: Driver:1 TEXT, IsUKVehicle: 1 BOOLEAN, Department: 1 TEXT, LicensePlate: 1 TEXT
+this entity class contains all vehicle that operated or owned by employees or the university. Each individual in this entity class is one motor vehicle. 
+
+## Properties 
+* Driver:1 Text
+* IsUKVehicle: 1 Text
+* Department: 1 Text
+* LicensePlate: 1 Text
 
 4. UK Risk Management
-UK Risk Management is the company that has the car insurance contract with the university. Thus, the UK Risk Management represent as a whole to be the individual in this entity class. It has properties like: Address: 1 TEXT, PhoneNumber: 1 TEXT
+UK Risk Management is the company that has the car insurance contract with the university. Thus, the UK Risk Management represent as a whole to be the individual in this entity class. 
+## Properties 
+* Address: 1 Text
+* PhoneNumber: 1 Text
 
 # Relationship
 1. Drive  
