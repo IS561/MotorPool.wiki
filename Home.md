@@ -50,11 +50,3 @@ Welcome to the MotorPool wiki!
 - The University of Kentucky - Sonic e-Learning Inc - Information is shared between them - cardinality 1:1
 - The University of Kentucky - Any Information sharing agent - cardinality 1:many
 
-
-Just testing. Others edit
-
-hello everyone~ can we try if we can edit this at the same time?
-
-I edited this line
-
-So good news! ![](https://cdn.shopify.com/s/files/1/1061/1924/products/Happy_Emoji_Icon_5c9b7b25-b215-4457-922d-fef519a08b06_large.png?v=1542446801)
