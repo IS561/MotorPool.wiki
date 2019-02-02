@@ -1,0 +1,5 @@
+# Entities
+
+# Relationships
+
+# Rationale
