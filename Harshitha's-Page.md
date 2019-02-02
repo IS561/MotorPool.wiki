@@ -9,5 +9,6 @@
 
 
 ## Relationship
-1. 
+1. The University of Kentucky - Sonic e-Learning Inc - Information is shared between them - cardinality 1:1
+2. The University of Kentucky - Any Information sharing agent - cardinality 1:many
 ## Rationale
