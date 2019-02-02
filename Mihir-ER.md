@@ -22,8 +22,9 @@
 * Zip: 1 Text
 * Sex: 1 Text
 * DateOfBirth: 1 Time
+* NumberOfTimesUKCarsDriven: 1 Integer
 
-## 3. Person
+## 3. Person Driving UK Vehicle
 ### Properties
 * Name: 1 Text
 * Address: 1 Text
@@ -33,6 +34,20 @@
 * Sex: 1 Text
 * DateOfBirth: 1 Time
 * NumberOfTimesUKCarsDriven: 1 Integer
+* LicenseIssueState:1 Text
+* YearsDrivingExperience: 1 Text
+* DateOfHire: 1 Time
+* DriverLicense: 1 Text
+
+## 4. Person
+### Properties
+* Name: 1 Text
+* Address: 1 Text
+* City: 1 Text
+* ST: 1 Text
+* Zip: 1 Text
+* Sex: 1 Text
+* DateOfBirth: 1 Time
 
 # Relationship
 ## 1. Approves
