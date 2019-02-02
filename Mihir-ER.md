@@ -32,7 +32,7 @@
 * Zip: 1 Text
 * Sex: 1 Text
 * DateOfBirth: 1 Time
-
+* NumberOfTimesUKCarsDriven: 1 Integer
 
 # Relationship
 ## 1. Approves
