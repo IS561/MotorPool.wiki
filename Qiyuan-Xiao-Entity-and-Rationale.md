@@ -1,5 +1,5 @@
 # Entity Class:
-1. University of Kentucky employee drivers: 
+1. University of Kentucky employee driver: 
 this entity class contain all employees who works and drives at University of Kentucky. Every individual who works at the university is an individual belong to this class. It has properties like: Name:1 TEXT,Work phone:1..2 TEXT, Address:1 TEXT, City:1 TEXT, ST:1 TEXT, Zip:1 TEXT, Sex:1 TEXT, DateOfBirth: 1 TIME, LisenceIssueState:1 TEXT, YearsDrivingExperience: 1 TEXT, DateOfHire: 1 TIME, DriverLisence: 1 TEXT
 
 2. University of Kentucky departments:
@@ -12,10 +12,24 @@ this entity class contains all vehicle that operated or owned by employees or th
 UK Risk Management is the company that has the car insurance contract with the university. Thus, the UK Risk Management represent as a whole to be the individual in this entity class. It has properties like: Address: 1 TEXT, PhoneNumber: 1 TEXT
 
 # Relationship
-1. employees drivers drives cars. 
-2. employee drivers work for the university
-3. the university signs the car insurance contract with UK Risk Management
-4. employee drivers work for certain department in the University of Kentucky
+1. Drive  
+Domain: employee driver
+Codomain: car
+Arity: 2 (binary relationship)
+Cardinality: 1-to-1
+
+2. work for
+Domain: university
+Codomain: employee driver
+Arity: 2 (binary relationship)
+Cardinality: 1-to-many
+
+3.  signs the car insurance contract 
+Domain: the university
+Codomain: UK Risk Management
+Arity: 2 (binary relationship)
+Cardinality: 1-to-1
+
 
 # Rationale
 1. As for the drivers, we are in the scenario that is about university motor pool therefore university employee drivers are the subject of the driving motion itself which makes them one of the subject in this scenario.
