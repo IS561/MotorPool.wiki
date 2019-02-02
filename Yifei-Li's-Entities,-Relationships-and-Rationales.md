@@ -20,6 +20,5 @@
   - Cardinality: 1-many
 
 # Rationales
-I choose the MVR form is because it is one of the most important documents that need to be filled in for a driver to borrow a UK vehicle from the university. Moreover, I think it should be carefully archived and made easily accessible for further reference.
-
+I choose the **MVR form** is because it is one of the most important documents that need to be filled in for a driver to borrow a UK vehicle from the university. Moreover, I think it should be carefully archived and made easily accessible in the system so that risk management is able to obtain drivers' information to make decisions on whether lend vehicles or not. 
 
