@@ -11,7 +11,7 @@
 * Domain: The University of Kentucky 
 * Codomain: Sonic e-Learning Inc, Any Information sharing agent
 * Arity: N
-* Cardinality 1-to-1
+* Cardinality 1-to-Many
 
 
 ## Rationale
