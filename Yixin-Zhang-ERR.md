@@ -59,3 +59,6 @@ A step-wise procedure for accident reports and liability claims.
 - Domain: procedure
 - Codomain: the set of pairs of claim and its corresponding report (a subset of the Cartesian product of claim and report)
 
+
+## Rationale
+All the entity classes are the elementary component for an insurance. All the relations are the basic connections of these entity classes.
