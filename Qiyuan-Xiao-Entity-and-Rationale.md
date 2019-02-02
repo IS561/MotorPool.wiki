@@ -18,10 +18,10 @@ this entity class contain all employees who works and drives at University of Ke
 ## 2. University of Kentucky departments:
 this entity class contains all administration departments in the university of Kentucky. Each individual is one department. 
 ### Properties 
-UKDepartment:0..1 Text
-DepartmentNumber:1 Text
-Supervisor/Contact:1 Text
-Supervisor/ContactPhone: 1 Text
+* UKDepartment:0..1 Text
+* DepartmentNumber:1 Text
+* Supervisor/Contact:1 Text
+* Supervisor/ContactPhone: 1 Text
 
 ## 3. Motor Vehicle
 this entity class contains all vehicle that operated or owned by employees or the university. Each individual in this entity class is one motor vehicle. 
