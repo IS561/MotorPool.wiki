@@ -10,7 +10,7 @@
 1. Information Sharing
 * Domain: The University of Kentucky 
 * Codomain: Sonic e-Learning Inc, Any Information sharing agent
-* Arity: N
+* Arity: n-ary
 * Cardinality 1-to-Many
 
 
