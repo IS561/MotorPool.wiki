@@ -10,10 +10,10 @@ this entity class contain all employees who works and drives at University of Ke
 * Zip:1 Text
 * Sex:1 Text
 * DateOfBirth: 1 Time
-* LisenceIssueState:1 Text
+* LicenseIssueState:1 Text
 * YearsDrivingExperience: 1 Text
 * DateOfHire: 1 Time
-* DriverLisence: 1 Text
+* DriverLicense: 1 Text
 
 ## 2. University of Kentucky departments:
 this entity class contains all administration departments in the university of Kentucky. Each individual is one department. 
