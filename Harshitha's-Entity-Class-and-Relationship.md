@@ -8,7 +8,7 @@ Sonic e-learning Inc is an entity class containing driver details - which can be
 ###  Properties
 * Phone: Text  
 * Fax: Text
-* Other Driver information: List
+* OtherDriverInformation: List
 
 # Relationship
 Information Sharing
