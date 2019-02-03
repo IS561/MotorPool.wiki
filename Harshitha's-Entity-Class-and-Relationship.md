@@ -2,9 +2,13 @@
 
 # Entity Class
 ## Sonic e-Learning Inc
+Sonic e-learning Inc is an entity class containing driver details - which can be shared with the University of Kentucky. This class has 2 types of properties, 
+1. How to reach them for the information  
+2. Driver Information
 ###  Properties
 * Phone: Text  
 * Fax: Text
+* Other Driver information: List
 
 # Relationship
 Information Sharing
