@@ -5,14 +5,14 @@ From D-1-1.pdf
 
 ## Entity Classes
 
-### Accident
+### 1. Accident
 #### Description
 Any vehicle accident involved in official university business.
 #### Attributes
 - Occurs on campus (truth value)
 - Personal responsibility occurs (truth value)
 
-### Vehicle Accident Report (VAR)
+### 2. Vehicle Accident Report (VAR)
 #### Description
 Report for accident.
 #### Attributes
@@ -20,14 +20,14 @@ Report for accident.
 - Provider (1 text)
 - Receiver (1 text)
 
-### Insurance Claim
+### 3. Insurance Claim
 #### Description
 Demand for payment in accordance with the Motor Vehicle Insurance policy.
 #### Attributes
 - Format (1 text)
 - Amount of payment (quantity)
 
-### Procedure of Reports and Claims
+### 4. Procedure of Reports and Claims
 #### Description
 A step-wise procedure for accident reports and liability claims.
 #### Attributes
@@ -38,21 +38,21 @@ A step-wise procedure for accident reports and liability claims.
 
 ## Relationships
 
-### Describes
+### 1. Describes
 - Description: Vehicle accident report describes accident. 
 - Arity: 2
 - Cardinality: 1-to-1
 - Domain: vehicle accident report (VAR)
 - Codomain: vehicle accident
 
-### Covers: 
+### 2. Covers: 
 - Description: Insurance claim covers accident.
 - Arity: 2
 - Cardinality: 1-to-1
 - Domain: insurance claim
 - Codomain: vehicle accident
 
-### Processes: 
+### 3. Processes: 
 - Description: Procedure processes claims and reports.
 - Arity: 3
 - Cardinality: 1-to-many
@@ -61,4 +61,13 @@ A step-wise procedure for accident reports and liability claims.
 
 
 ## Rationale
-All the entity classes are the elementary component for an insurance. All the relations are the basic connections of these entity classes.
+### Why is Insurance an Important Part of the Information System
+As long as there exists use of vehicles, there is use of vehicles, accidents might occur and lead to damage of vehicles and injury of people. In this case, insurance is brought to front as a means of protection from financial loss. Therefore, Insurance has become necessary for use of vehicles, which brings the part related to insurance essential to the vehicle information system. 
+
+### Entity Classes
+All the entity classes are the elementary component for an insurance. 
+
+Accidents are the cause of the needs for an insurance. Anything of the insurance starts from an accident. And to realize the goal of insurance, i.e. protection from financial loss, procedures are sure to be designed. To implement the procedure, claims to demand payment and report to decide the amount etc. are necessary.
+
+### Relationships
+All the relations are the basic connections of these entity classes. 
