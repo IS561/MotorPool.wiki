@@ -7,10 +7,10 @@ Welcome to the MotorPool wiki!
 
 ## Entity Class:
 ### [Qiyuan](https://github.com/IS561/MotorPool/wiki/Qiyuan-Xiao-Entity-and-Rationale)
-- University of Kentucky employee driver
-- University of Kentucky departments
+- University of Kentucky Employee Driver
+- University of Kentucky Departments
 - Motor Vehicle
-- UK Risk Management UK Risk Management
+- UK Risk Management
 
 ### [Yifei](https://github.com/IS561/MotorPool/wiki/Yifei-Li's-Entities,-Relationships-and-Rationales)
 - Motor Vehicle Record (MVR) Release and Information Form
@@ -25,7 +25,11 @@ Welcome to the MotorPool wiki!
 ### [Harshitha](https://github.com/IS561/MotorPool/wiki/Harshitha's-Page)
 - Sonic e-Learning Inc
 
-
+### [Yunya](https://github.com/IS561/MotorPool/wiki/Yunyagu--Entities,-Relationship-and-Rationale)
+- Passenger van drivers
+- Driver safety awareness training course content
+- Test
+- Training Result
 
 ## Relationship:
 ### [Qiyuan](https://github.com/IS561/MotorPool/wiki/Qiyuan-Xiao-Entity-and-Rationale)
@@ -45,3 +49,8 @@ Welcome to the MotorPool wiki!
 ### [Harshitha](https://github.com/IS561/MotorPool/wiki/Harshitha's-Page)
 - The University of Kentucky - Sonic e-Learning Inc - Information is shared between them - cardinality 1:1
 
+### [Yunya](https://github.com/IS561/MotorPool/wiki/Yunyagu--Entities,-Relationship-and-Rationale)
+- Learns
+- Has content
+- Takes
+- Leads to
