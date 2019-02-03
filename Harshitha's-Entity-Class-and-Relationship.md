@@ -11,7 +11,7 @@ Sonic e-learning Inc is an entity class containing driver details - which can be
 * OtherDriverInformation: List
 
 # Relationship
-Information Sharing
+To Share Information
 * Domain: The University of Kentucky 
 * Codomain: Sonic e-Learning Inc, Any Information sharing agent
 * Arity: n-ary
