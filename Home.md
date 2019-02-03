@@ -23,11 +23,7 @@ Welcome to the MotorPool wiki!
 - Procedure for Vehicle Accident Report and Liability Claims
 
 ### [Harshitha](https://github.com/IS561/MotorPool/wiki/Harshitha's-Page)
-- UK Risk Management
 - Sonic e-Learning Inc
-- Supervisor/Contact
-- UK Department
-- Driver
 
 
 
@@ -48,5 +44,4 @@ Welcome to the MotorPool wiki!
 
 ### [Harshitha](https://github.com/IS561/MotorPool/wiki/Harshitha's-Page)
 - The University of Kentucky - Sonic e-Learning Inc - Information is shared between them - cardinality 1:1
-- The University of Kentucky - Any Information sharing agent - cardinality 1:many
 
