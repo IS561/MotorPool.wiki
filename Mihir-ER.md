@@ -24,13 +24,4 @@ The University of Kentucky Department Administrator is known to look over four m
 * Arity: 5 (ternary relationship)
 * Cardinality: 1-to-N,N
 
-## 2. Provides Protection To
-* Domain: Fleet Insurance Policy
-* Codomain: University of Kentucky
-* Arity: 2 (binary relationship)
-* Cardinality: 1-to-1
-
-## 3. 
-
-
 # Rationale
