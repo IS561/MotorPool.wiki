@@ -1,6 +1,8 @@
+# Checklist of Pages
+
 Welcome to the MotorPool wiki!
 
-# Check What We've Got Here Before *git push* Haha
+** Check What We've Got Here Before *git push* **
 
 - [Check Entity Class](https://github.com/IS561/MotorPool/wiki#entity-class) 
 - [Check Relationship](https://github.com/IS561/MotorPool/wiki#relationship)
@@ -31,6 +33,11 @@ Welcome to the MotorPool wiki!
 - Test
 - Training Result
 
+### [Mihir](https://github.com/IS561/MotorPool/wiki/Mihir-ER)
+- University of Kentucky Department Administrator
+
+
+
 ## Relationship:
 ### [Qiyuan](https://github.com/IS561/MotorPool/wiki/Qiyuan-Xiao-Entity-and-Rationale)
 - Drive
@@ -54,3 +61,6 @@ Welcome to the MotorPool wiki!
 - Has content
 - Takes
 - Leads to
+
+### [Mihir](https://github.com/IS561/MotorPool/wiki/Mihir-ER)
+- Approves
