@@ -2,7 +2,7 @@
 
 Welcome to the MotorPool wiki!
 
-** Check What We've Got Here Before *git push* **
+__Check What We've Got Here Before *git push*__
 
 - [Check Entity Class](https://github.com/IS561/MotorPool/wiki#entity-class) 
 - [Check Relationship](https://github.com/IS561/MotorPool/wiki#relationship)
